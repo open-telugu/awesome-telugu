@@ -123,6 +123,7 @@ Telugu is a Dravidian language spoken by more than 80 million people, mainly in 
 ### Children's Reading
 
 - [StoryWeaver](https://storyweaver.org.in/en/stories?language=Telugu) - Openly licensed children's stories from Pratham Books, with many in Telugu and sorted by reading level.
+- [Telugu Kathalu](https://telugu.xyz/kathalu/) - Puranic tales and fables such as the Panchatantra, Tenali Ramakrishna and Paramanandayya, each with its characters and moral, and one story as a narrated animated film. Free to read, no sign-up.
 
 ### Books and Reviews
 
