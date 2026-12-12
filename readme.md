@@ -72,6 +72,7 @@ Telugu is a Dravidian language spoken by more than 80 million people, mainly in 
 - [50LANGUAGES](https://50languages.com/learn-telugu-easily-and-fast) - Topic-based lessons for beginners with free audio.
 - [Telugu on Wikibooks](https://en.wikibooks.org/wiki/Telugu) - Open textbook that anyone can edit.
 - [FreeLanguage.org](https://freelanguage.org/learn-telugu) - Directory of free learning material.
+- [Telugu Letters](https://telugu.xyz/letters/) - Printable A4 alphabet chart with audio, and tracing sheets for every letter, guninthalu, ottulu and a child's own name. Free for home and classroom printing.
 
 ### Grammar
 
