@@ -397,6 +397,7 @@ These are scrapers for building your own corpus, not ready-made datasets.
 - [Today](https://today.opentelugu.org/) - Daily page for each district, with weather, news, panchangam and everyday tools (Open Telugu).
 - [Margadarshini](https://margam.opentelugu.org/) - Step-by-step guides to government work in Telangana and Andhra Pradesh, such as certificates, pensions, scholarships and licences, each step with its official source (Open Telugu).
 - [Roju Lekkalu](https://roju.opentelugu.org/) - Everyday sums for Telangana and Andhra Pradesh, such as electricity bills, vehicle tax, land registration costs and savings interest, working offline (Open Telugu).
+- [ManaTools](https://manatools.in/) - Free everyday tools in Telugu, such as photo and signature resizers, an image compressor, and EMI, GST, BMI and age calculators, that run in the browser.
 
 ## Institutions
 
