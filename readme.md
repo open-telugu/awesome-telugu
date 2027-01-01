@@ -163,6 +163,7 @@ Works in Telugu come first, followed by Sanskrit works shown in Telugu script.
 - [NTV Telugu](https://ntvtelugu.com/) - Television news channel.
 - [Samayam Telugu](https://telugu.samayam.com/) - News portal of the Times of India group.
 - [Oneindia Telugu](https://telugu.oneindia.com/) - News portal.
+- [MeMo Pulse](https://memopulse.in/) - Free-to-read Telugu news site covering Andhra Pradesh, technology, finance and cricket, with a weekly e-paper.
 
 ## Typing and Input
 
